@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",()=>{const t=window.location.pathname;document.querySelectorAll(".nav-links a").forEach(n=>{const e=n.getAttribute("href");t.endsWith(e)||t==="/"&&e==="/"||t.includes(e)&&e!=="/"?n.classList.add("active"):n.classList.remove("active")})});
